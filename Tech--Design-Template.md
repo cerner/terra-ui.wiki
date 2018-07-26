@@ -1,20 +1,24 @@
-Expected behavior:
-{describe expected behavior, include visuals if helpful}
+## Expected behavior:
+Describe expected behavior, include visuals if helpful
 
-Responsiveness:
-{describe any responsive considerations}
+## Responsiveness:
+Describe any responsive considerations
 
-I18N / Bidirectionality
-{describe any i18n / bidirectionality considerations}
+## I18N / Bidirectionality:
+Describe any i18n / bidirectionality considerations
 
-Accessibility
-{describe any Accessibility considerations}
+## Accessibility:
+Describe any Accessibility considerations
 
-React Props:
-|| Prop || Type || Default || Description ||
-| lorem | String | 'ipsum' | Dolor |
+## React Props:
+| Prop  | Type | Default Value | Required | Description |
+| ----- | ---- | ------------- | -------- | ----------- |
+| foo   | string | bar         | false    | lorem ipsum |
+| isBaz | boolean | false      | false    | lorem ipsum |
 
-Example:
-{code}
+
+## Example:
+
+```jsx
 <Component lorem="ipsum" intent="primary" size="huge" />
-{code}
+```
